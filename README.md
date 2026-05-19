@@ -1,16 +1,53 @@
-# React + Vite
+# Todo App with LocalStorage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional Todo application built with React and Vite. The app supports full CRUD operations, filtering, localStorage persistence, keyboard accessibility, and responsive design.
 
-Currently, two official plugins are available:
+## Live Demo
+https://todo-app-amber-nu-77.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## GitHub Repository
+https://github.com/AMRIsoja/todo-app
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new todos
+- Edit existing todos
+- Delete todos
+- Mark todos as completed
+- Filter by All, Active, and Completed
+- Persist data using localStorage
+- Context-aware empty state messages
+- Statistics dashboard
+- Keyboard accessibility (Enter, Escape, Tab)
+- Responsive design
+- Smooth animations and transitions
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- localStorage API
+
+## Project Structure
+
+src/
+├── components/
+│   ├── TodoForm.jsx
+│   ├── TodoList.jsx
+│   ├── TodoItem.jsx
+│   └── EmptyState.jsx
+├── hooks/
+│   └── useLocalStorage.js
+├── App.jsx
+├── main.jsx
+└── index.css
+
+## Getting Started
+
+```bash
+git clone https://github.com/AMRIsoja/todo-app.git
+cd todo-app
+npm install
+npm run dev
